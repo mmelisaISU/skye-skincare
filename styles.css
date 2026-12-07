@@ -1,0 +1,378 @@
+:root {
+  --ink: #1c2b36;
+  --muted: #344e5d;
+  --sky: #7fb9d7;
+  --sky-deep: #7ab2d3;
+  --paper: #ffffff;
+  --mist: #e7f3f8;
+  --card: #f4f4f4;
+  --line: #1c2b36;
+  --max: 1060px;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  color: var(--ink);
+  background: var(--paper);
+  font-family: Lato, sans-serif;
+}
+img { max-width: 100%; display: block; }
+a { color: inherit; }
+button, input { font: inherit; }
+.skip {
+  position: absolute;
+  left: 1rem;
+  top: -4rem;
+}
+.skip:focus { top: 1rem; background: #fff; padding: 0.4rem 0.7rem; }
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+}
+
+.site-header {
+  background: #fff url("assets/header.png") center top / 100% 81px no-repeat;
+}
+.promo {
+  margin: 0;
+  min-height: 48px;
+  display: grid;
+  place-items: center;
+  font-size: 13px;
+  letter-spacing: 0.01em;
+}
+.brand-row {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  padding: 0.4rem 1.5rem 0.2rem;
+}
+.logo {
+  grid-column: 2;
+  font-family: "Yeseva One", serif;
+  font-size: clamp(1.7rem, 3vw, 2.25rem);
+  text-decoration: none;
+  background: linear-gradient(90deg, #628faa 0%, #fff 40%, #628faa 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: #628faa;
+}
+.tools {
+  justify-self: end;
+  display: flex;
+  gap: 0.85rem;
+}
+.icon-btn {
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--ink);
+  cursor: pointer;
+}
+.icon-btn svg { width: 22px; height: 22px; }
+.nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1.35rem;
+  padding: 0.35rem 1rem 0.9rem;
+}
+.nav a {
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.hero, .bestsellers, .story-band, .social, .reviews, .promises {
+  width: min(var(--max), calc(100% - 2rem));
+  margin-inline: auto;
+}
+.hero { margin-top: 0.5rem; }
+.hero-frame {
+  position: relative;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #eceae6;
+}
+.hero-frame img {
+  width: 100%;
+  height: min(52vw, 507px);
+  object-fit: cover;
+  object-position: right center;
+}
+.hero-cta {
+  position: absolute;
+  left: 6%;
+  bottom: 14%;
+  display: inline-grid;
+  place-items: center;
+  min-width: 220px;
+  height: 42px;
+  padding: 0 1rem;
+  background: var(--sky);
+  color: var(--ink);
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 15px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.bestsellers { margin-top: 3.2rem; }
+.best-intro { max-width: 11rem; }
+.best-intro h2 {
+  margin: 0;
+  font-family: "Yeseva One", serif;
+  font-weight: 400;
+  font-size: 1.25rem;
+  line-height: 1.2;
+}
+.best-intro p { margin: 0.7rem 0 0; font-size: 1.05rem; line-height: 1.35; }
+.product-row {
+  list-style: none;
+  margin: 1.4rem 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 245px));
+  justify-content: end;
+  gap: 1.4rem;
+}
+.product img {
+  width: 100%;
+  aspect-ratio: 245 / 210;
+  object-fit: cover;
+  border-radius: 10px 10px 0 0;
+  background: #f7f4f1;
+}
+.product-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-top: 0.55rem;
+}
+.product h3 {
+  margin: 0;
+  font-family: "Playfair Display", serif;
+  font-size: 1rem;
+}
+.price { margin: 0; font-size: 0.95rem; }
+.rating {
+  margin: 0.25rem 0 0;
+  font-size: 0.85rem;
+  display: flex;
+  gap: 0.45rem;
+}
+.rating span:first-child { color: #1c2b36; letter-spacing: -0.08em; }
+.outline-btn {
+  display: grid;
+  place-items: center;
+  width: min(517px, 100%);
+  height: 40px;
+  margin: 2.2rem auto 0;
+  border: 1px solid #111;
+  text-decoration: none;
+  font-family: "Playfair Display", serif;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.story-band {
+  margin-top: 2.4rem;
+  display: grid;
+  grid-template-columns: 1.55fr 1fr;
+  gap: 1.1rem;
+}
+.story-card, .community {
+  position: relative;
+  min-height: 420px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+.story-card { background: #f3f3f3; }
+.story-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.55;
+}
+.story-copy {
+  position: relative;
+  padding: 2.4rem 2.4rem 2rem;
+  max-width: 28rem;
+}
+.story-copy h2 {
+  margin: 0 0 1.3rem;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.05;
+  font-weight: 700;
+}
+.story-copy p { margin: 0; font-size: 1.25rem; line-height: 1.35; }
+.community {
+  background: var(--sky-deep);
+  padding: 2.6rem 2.2rem 2rem;
+}
+.community h2 {
+  margin: 0;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(1.6rem, 2.4vw, 2rem);
+  line-height: 1.15;
+}
+.community > p { margin: 0.8rem 0 0; font-size: 1.1rem; line-height: 1.4; max-width: 20rem; }
+.signup {
+  margin-top: 3.5rem;
+  max-width: 234px;
+}
+.signup input {
+  width: 100%;
+  border: 0;
+  border-bottom: 1px solid var(--ink);
+  background: transparent;
+  padding: 0.35rem 0 0.45rem;
+  font-size: 1.15rem;
+}
+.signup input::placeholder { color: var(--ink); opacity: 1; }
+.signup button {
+  width: 100%;
+  margin-top: 1.2rem;
+  height: 40px;
+  border: 1px solid var(--ink);
+  background: transparent;
+  font-family: "Yeseva One", serif;
+  font-size: 1.15rem;
+  cursor: pointer;
+}
+.form-note { margin: 0.8rem 0 0; }
+
+.social {
+  margin-top: 1.2rem;
+  border-radius: 10px;
+  background: var(--sky-deep);
+  text-align: center;
+  padding: 1.1rem 1.5rem 1.3rem;
+}
+.social h2 {
+  margin: 0;
+  font-family: "Playfair Display", serif;
+  font-weight: 600;
+  font-size: 1.5rem;
+}
+.social p { margin: 0.55rem auto 0.8rem; max-width: 42rem; font-weight: 300; }
+.social ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 1.6rem;
+  flex-wrap: wrap;
+  margin: 0;
+  padding: 0;
+}
+.social a { text-decoration: none; font-weight: 700; }
+
+.reviews {
+  margin-top: 1.2rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr 2.1fr;
+  grid-template-rows: 240px 240px;
+  gap: 1.1rem;
+}
+.reviews img, .reviews blockquote {
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  object-fit: cover;
+}
+.reviews img:nth-child(1) { grid-column: 1; grid-row: 1; }
+.reviews img:nth-child(2) { grid-column: 2; grid-row: 1; }
+.reviews blockquote:nth-child(3) { grid-column: 3; grid-row: 1; }
+.reviews blockquote:nth-child(4) { grid-column: 1 / span 2; grid-row: 2; }
+.reviews img:nth-child(5) { grid-column: 3; grid-row: 2; width: calc(50% - 0.55rem); }
+.reviews img:nth-child(6) { grid-column: 3; grid-row: 2; width: calc(50% - 0.55rem); justify-self: end; }
+.reviews blockquote {
+  margin: 0;
+  background: #f3f3f3;
+  padding: 1.6rem 1.8rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.reviews p {
+  margin: 0;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(1.35rem, 2vw, 1.8rem);
+  line-height: 1.25;
+}
+.reviews footer { margin-top: 1.2rem; font-family: Lato, sans-serif; font-size: 1rem; }
+
+.promises {
+  margin-top: 1.1rem;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  padding: 0.85rem 1.2rem;
+  background: #ececec;
+  border-radius: 10px;
+  color: var(--muted);
+}
+
+.site-footer {
+  margin-top: 1.4rem;
+  background: var(--mist);
+  border-top: 8px solid var(--sky);
+}
+.footer-grid {
+  width: min(var(--max), calc(100% - 2rem));
+  margin: 0 auto;
+  padding: 2.2rem 0 1.4rem;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+}
+.footer-grid h2 {
+  margin: 0 0 0.7rem;
+  font-size: 0.95rem;
+  letter-spacing: 0.08em;
+}
+.footer-grid a, .footer-grid p {
+  display: block;
+  margin: 0.35rem 0;
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+.legal {
+  width: min(var(--max), calc(100% - 2rem));
+  margin: 0 auto;
+  padding: 0.4rem 0 1.6rem;
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  font-size: 0.85rem;
+}
+.legal a { margin-right: 1.2rem; text-decoration: none; }
+
+@media (max-width: 860px) {
+  .product-row, .story-band, .reviews, .footer-grid {
+    grid-template-columns: 1fr;
+    justify-content: stretch;
+  }
+  .reviews { grid-template-rows: auto; }
+  .reviews img, .reviews blockquote, .reviews img:nth-child(5), .reviews img:nth-child(6) {
+    grid-column: auto;
+    grid-row: auto;
+    width: 100%;
+    height: 240px;
+    justify-self: stretch;
+  }
+  .best-intro { max-width: none; }
+  .hero-cta { left: 1rem; bottom: 1rem; }
+}
