@@ -31,6 +31,18 @@ if (track) {
   window.addEventListener("resize", fillCarousel);
 }
 
+const logo = document.querySelector(".logo");
+if (logo) {
+  logo.addEventListener("mouseenter", () => {
+    logo.classList.remove("is-shining");
+    void logo.offsetWidth;
+    logo.classList.add("is-shining");
+  });
+  logo.addEventListener("animationend", () => {
+    logo.classList.remove("is-shining");
+  });
+}
+
 const form = document.querySelector("#signup");
 if (form) {
   form.addEventListener("submit", (event) => {
