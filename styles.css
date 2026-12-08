@@ -85,6 +85,21 @@ button, input { font: inherit; }
   padding: 0 4.5rem;
   background: #fff;
 }
+.portfolio-back {
+  grid-column: 1;
+  justify-self: start;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: #1c2b36;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.portfolio-back:hover {
+  color: #7ab2d3;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
 @property --shine {
   syntax: "<percentage>";
   inherits: false;
