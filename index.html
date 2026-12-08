@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:wght@500;600;700&family=Yeseva+One&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=52">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -15,10 +15,13 @@
   <header class="site-header">
     <p class="promo">
       <img src="assets/header.png" alt="">
-      <span>Free shipping on US orders of $50+</span>
+      <span class="promo-line">
+        <span>Free shipping on US orders of $50+</span>
+        <span>Use code: FREESKIN</span>
+      </span>
     </p>
     <div class="brand-row">
-      <a class="logo" href="#top">Skye Skincare</a>
+      <a class="logo" href="#top"><span class="logo-sky">Skye Skincare</span><span class="logo-cloud" aria-hidden="true"><span>Skye Skincare</span></span></a>
       <div class="tools" aria-label="Account">
         <button type="button" class="icon-btn" aria-label="Search">
           <img src="assets/icons/search.svg" alt="">
@@ -58,7 +61,10 @@
       <ul class="product-row">
         <li>
           <article class="product">
-            <img src="assets/cleanser.png" alt="Milky Cleanser tube">
+            <div class="product-photo">
+              <img src="assets/cleanser.png" alt="Milky Cleanser tube">
+              <img class="photo-hover" src="assets/cleanser-hover.png" alt="">
+            </div>
             <div class="product-meta">
               <h3>Milky Cleanser</h3>
               <p class="price">$40.00</p>
@@ -68,7 +74,10 @@
         </li>
         <li>
           <article class="product">
-            <img src="assets/toner.png" alt="Purifying Toner bottle">
+            <div class="product-photo">
+              <img src="assets/toner.png" alt="Purifying Toner bottle">
+              <img class="photo-hover" src="assets/toner-hover.png" alt="">
+            </div>
             <div class="product-meta">
               <h3>Purifying Toner</h3>
               <p class="price">$42.00</p>
@@ -78,7 +87,10 @@
         </li>
         <li>
           <article class="product">
-            <img src="assets/moisturizer.png" alt="Hydrating Moisturizer jar">
+            <div class="product-photo">
+              <img src="assets/moisturizer.png" alt="Hydrating Moisturizer jar">
+              <img class="photo-hover" src="assets/moisturizer-hover.png" alt="">
+            </div>
             <div class="product-meta">
               <h3>Hydrating Moisturizer</h3>
               <p class="price">$45.00</p>
@@ -139,14 +151,12 @@
 
     <div class="promise-wrap" aria-label="Brand promises">
       <div class="promise-track">
-        <p><img src="assets/icons/animal.svg" alt=""> Never Tested on Animals</p>
-        <p><img src="assets/icons/plant.svg" alt=""> Plant Based Ingredients</p>
-        <p><img src="assets/icons/heart.svg" alt=""> Thoughtfully Made</p>
-        <p><img src="assets/icons/cloud.svg" alt=""> Organic Skincare</p>
-        <p><img src="assets/icons/animal.svg" alt=""> Never Tested on Animals</p>
-        <p><img src="assets/icons/plant.svg" alt=""> Plant Based Ingredients</p>
-        <p><img src="assets/icons/heart.svg" alt=""> Thoughtfully Made</p>
-        <p><img src="assets/icons/cloud.svg" alt=""> Organic Skincare</p>
+        <div class="promise-set">
+          <p><img src="assets/icons/animal.svg" alt=""> Never Tested on Animals</p>
+          <p><img src="assets/icons/plant.svg" alt=""> Plant Based Ingredients</p>
+          <p><img src="assets/icons/heart.svg" alt=""> Thoughtfully Made</p>
+          <p><img src="assets/icons/cloud.svg" alt=""> Organic Skincare</p>
+        </div>
       </div>
     </div>
     <div class="promise-rule" aria-hidden="true"></div>
@@ -191,6 +201,6 @@
       <p>2026 All Rights Reserved</p>
     </div>
   </footer>
-  <script src="script.js"></script>
+  <script src="script.js?v=51"></script>
 </body>
 </html>
